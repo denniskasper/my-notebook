@@ -35,7 +35,7 @@
     "@mozilla/readability": "^0.6.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "drizzle-orm": "0.45.4",
     "jsdom": "^31.0.0",
     "lucide-react": "^1.68.0",
