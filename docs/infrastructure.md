@@ -2,7 +2,7 @@
 
 > **No longer developed or deployed.** The production app and all CI (GitHub Actions and Dependabot) were removed in December 2026. This page describes the setup as it ran.
 
-How a change travels from an issue to production, where the network boundaries sit, and what happens when a release is unhealthy. Decisions behind it: [ADR 0003](adr/0003-ci-built-image-deployed-to-dokploy-with-rollback.md).
+How a change travels from an issue to production, where the network boundaries sit, and what happens when a release is unhealthy. Decisions behind it: [ADR 0003](adr/0003-ci-built-image-deployed-to-dokploy-with-rollback.md). What runs inside the app is in [architecture.md](architecture.md).
 
 ## System map
 
