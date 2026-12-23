@@ -1,5 +1,7 @@
 # Deployment
 
+> **Not deployed at the moment.** The production app was removed in December 2026 together with the CI `deploy` job. CI still tests, scans and publishes the image. This page describes the setup as it ran; to deploy again, restore the `deploy` job from Git history.
+
 How the app is built and shipped. Production runs the image CI builds ([ADR 0003](../adr/0003-ci-built-image-deployed-to-dokploy-with-rollback.md)) on a self-hosted Dokploy server; Docker Swarm rolls it out start-first and rolls it back on its own when it is unhealthy. Rolling back by hand: [rollback.md](rollback.md).
 
 Every push to `main` runs `check → test → image → security → publish → deploy`. A merge that only touches docs or Markdown doesn't run CI and isn't deployed.
